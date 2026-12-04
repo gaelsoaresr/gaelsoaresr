@@ -64,13 +64,6 @@
 
 > 🚧 = em construção — os links aparecem aqui conforme cada projeto é publicado.
 
-## 📈 Estatísticas
-
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=gaelsoaresr&show_icons=true&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaelsoaresr&layout=compact&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"/>
-</p>
-
 ---
 
 <p align="center"><i>Aberto a oportunidades de estágio — vamos conversar no <a href="https://www.linkedin.com/in/gael-soares/">LinkedIn</a>!</i></p>
