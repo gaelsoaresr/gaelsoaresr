@@ -56,7 +56,7 @@
 
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
-| 🚧 **automacao-relatorios-python** | Gera relatórios em PDF e Excel com gráficos a partir de planilhas brutas | Python · pandas · openpyxl · matplotlib |
+| 📊 **[automacao-relatorios-python](https://github.com/gaelsoaresr/automacao-relatorios-python)** | Transforma uma planilha bruta em relatório PDF + Excel com gráficos, com um único comando | Python · pandas · openpyxl · matplotlib · reportlab |
 | 🚧 **extrator-pdf-ia** | Extrai dados estruturados de PDFs com IA e gera planilhas | Python · LLM · regex |
 | 🚧 **pipeline-etl-sql** | ETL de dados públicos para banco SQL com consultas analíticas | Python · SQL · SQLite/PostgreSQL |
 | 🚧 **dashboard-saude-publica** | Dashboard interativo com indicadores de saúde pública | Python · Streamlit |
