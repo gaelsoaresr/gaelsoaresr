@@ -49,3 +49,28 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+
+## 🚀 Projetos em destaque
+
+<!-- Atualizado a cada projeto novo publicado. -->
+
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| 🚧 **automacao-relatorios-python** | Gera relatórios em PDF e Excel com gráficos a partir de planilhas brutas | Python · pandas · openpyxl · matplotlib |
+| 🚧 **extrator-pdf-ia** | Extrai dados estruturados de PDFs com IA e gera planilhas | Python · LLM · regex |
+| 🚧 **pipeline-etl-sql** | ETL de dados públicos para banco SQL com consultas analíticas | Python · SQL · SQLite/PostgreSQL |
+| 🚧 **dashboard-saude-publica** | Dashboard interativo com indicadores de saúde pública | Python · Streamlit |
+| 🚧 **api-chamados-java** | API REST para sistema de chamados com testes | Java 17 · Spring Boot · JUnit |
+
+> 🚧 = em construção — os links aparecem aqui conforme cada projeto é publicado.
+
+## 📈 Estatísticas
+
+<p>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=gaelsoaresr&show_icons=true&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaelsoaresr&layout=compact&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"/>
+</p>
+
+---
+
+<p align="center"><i>Aberto a oportunidades de estágio — vamos conversar no <a href="https://www.linkedin.com/in/gael-soares/">LinkedIn</a>!</i></p>
